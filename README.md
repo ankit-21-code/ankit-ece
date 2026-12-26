@@ -31,5 +31,5 @@ To become a skilled Electronics Engineer
 by combining Electronics and Modern Technology.
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn Link]
-- Email: [Your Email]
+- LinkedIn: https://www.linkedin.com/in/ankit-dagar-488b37319
+- Email: adagar1121@gmail.com
